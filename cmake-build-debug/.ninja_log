@@ -1,0 +1,20 @@
+# ninja log v5
+2090	3261	6888681241613837	CMakeFiles/tpi.dir/tests/sugerir121TEST.obj	f5face6b34ec79d5
+3	676	6887705941177568	CMakeFiles/tpi.dir/auxiliares.obj	92656e5c64acfa0e
+8	940	6887705943840443	CMakeFiles/tpi.dir/main.obj	5ed760da4ffe054
+677	1358	6887705948049177	CMakeFiles/tpi.dir/ejercicios.obj	2fe89c8c70972588
+2114	3237	6888681241354022	CMakeFiles/tpi.dir/tests/ganoTEST.obj	ee5ae39ee2e71a0f
+1185	1914	6887707789175873	lib/googletest-master/googlemock/gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	8c424c09cf3c6218
+2109	3240	6888681241393918	CMakeFiles/tpi.dir/tests/jugarPlusTEST.obj	9c46432df6e1f9fc
+365	2109	6888681230077570	CMakeFiles/tpi.dir/tests/perdioTEST.obj	90e56e308f299d2a
+443	2077	6888681229738472	CMakeFiles/tpi.dir/tests/minasAdyacentesTEST.obj	328cc29b52fbfbb8
+440	2114	6888681230077570	CMakeFiles/tpi.dir/tests/cambiarBanderitaTEST.obj	bb7ce8a50517c75e
+2434	7754	6887706011944437	lib/googletest-master/googlemock/gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	d92f4f43b874b6af
+1179	2901	6887707799033404	lib/googletest-master/googlemock/gtest/libgtestd.a	b3891acc4b714a01
+2901	2964	6887707799686704	lib/googletest-master/googlemock/gtest/libgtest_maind.a	fcda825ac0c9d85c
+4	1329	6888686756088723	CMakeFiles/tpi.dir/tests/minasAdyacentesTEST.obj	7a5735cd979f892b
+18	1417	6888686756886589	CMakeFiles/tpi.dir/tests/ganoTEST.obj	6841c0397c26b2b0
+9	1462	6888686757425145	CMakeFiles/tpi.dir/tests/cambiarBanderitaTEST.obj	915f92ec2dd0658d
+1418	2518	6888686767966961	CMakeFiles/tpi.dir/tests/perdioTEST.obj	ca5a0912490088d2
+1329	2536	6888686768166423	CMakeFiles/tpi.dir/tests/jugarPlusTEST.obj	f6788d5add08d994
+1462	2640	6888686769189480	CMakeFiles/tpi.dir/tests/sugerir121TEST.obj	af5efceca3bd1ac6
